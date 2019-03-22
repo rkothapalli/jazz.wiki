@@ -1,9 +1,9 @@
+#### Sharing Access
 
+* Service owners can share access to other users collaborating on the project
+* Service owners will be able to add/remove users to specific roles for their services. 
 
-Service owners will be able to add/remove users to specific roles for their services. Supported access categories & roles:
-
-
-### Category
+#### Supported categories & roles:
 
 |Category       | Role    |Description     |
 |---------------|:-------:|:---------------|
@@ -13,7 +13,5 @@ Service owners will be able to add/remove users to specific roles for their serv
 |Code	        |read	  |Users with this role get read-only permissions to the code|
 |Deploy	        |write	  |Users with this role get access to trigger deployments to this service in Jazz UI|
 |Deploy	        |read	  |Users with this role get read-only access to deployment logs for this service|
-
-Test 
 
 
