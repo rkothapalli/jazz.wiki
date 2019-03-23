@@ -1,11 +1,11 @@
-#### Access Control
+## Overview
 
-* Access control determines what users can or can't do in a service. 
-* Users can be added or removed from specific roles in a given category via Access Control tab
+Service owners can share access to other users who are collaborating in team, application or product setup. Access control determines what users can or cannot do in a service based on the role. Users can be added or removed from specific roles in a given category using Access Control.
 
+## Access Categories
 #### Management Access is used to manage the service
-* Users with _**Admin**_ can administer the service, modify access controls to other users, approve production deployments.
-* Users with _**Read**_ can view the service. Adding user to other categories will automatically give read access to the service
+* Users with _**Admin**_ access can administer the service, modify access controls to other users, approve production deployments.
+* Users with _**Read**_ access can view the service. Adding user to other categories will automatically give read access to the service
 
 #### Code Access is used to control the permissions of the code repository of the service
 * Users with _**Read**_ access in this category will get read-only permission to the code repository
