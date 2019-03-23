@@ -1,6 +1,6 @@
 ## Overview
 
-Service owners can share access to other users who are collaborating in team, application or product setup. Access control determines what users can or cannot do in a service based on the role. Users can be added or removed from specific roles in a given category using Access Control.
+Service owners can share access with other users who are collaborating in team, application or product setup. Access control determines what users can or cannot do in a service based on the role. Users can be added or removed from specific roles in a given category using Access Control feature.
 
 ## Access Categories
 #### Management Access is used to manage the service
