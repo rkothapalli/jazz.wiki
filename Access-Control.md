@@ -19,4 +19,12 @@ Service owners can share access with other users who are collaborating in team, 
 * Users with _**Write**_ access in this category can trigger deployments and access logs for this service in Jazz UI
 
 ## Manage Access
+From the service catalog page, click on the service which will take you to the service overview page. You can find Access Control tab which will be used to manage access control as shown below. Only users with admin access to the service can manage the access
+
+
+
+
+
+
+Click on the edit button to add users to each of the categories
 
