@@ -2,6 +2,9 @@
 
 Service owners can share access with other users who are collaborating in team, application or product setup. Access control determines what users can or cannot do in a service based on the role. Users can be added or removed from specific roles in a given category using Access Control feature.
 
+* [Access Categories](https://github.com/rkothapalli/jazz/wiki/Access-Control#Access-Categories)
+* [Manage Access](https://github.com/rkothapalli/jazz/wiki/Access-Control#Manage-Access)
+
 ## Access Categories
 #### Management Access is used to manage the service
 * Users with _**Admin**_ access can administer the service, modify access controls to other users, approve production deployments.
@@ -15,4 +18,5 @@ Service owners can share access with other users who are collaborating in team, 
 * Users with _**Read**_ access in this category will get read access to deployment logs for this service in Jazz UI
 * Users with _**Write**_ access in this category can trigger deployments and access logs for this service in Jazz UI
 
+## Manage Access
 
