@@ -7,7 +7,7 @@ Service owners can share access with other users who are collaborating in team, 
 
 ## Access Categories
 #### Management Access is used to manage the service
-* Users with _**Admin**_ access can administer the service, modify access controls to other users, approve production deployments.
+* Users with _**Admin**_ access can administer the service, modify access controls to other users
 * Users with _**Read**_ access can view the service. Adding user to other categories will automatically give read access to the service
 
 #### Code Access is used to control the permissions of the code repository of the service
