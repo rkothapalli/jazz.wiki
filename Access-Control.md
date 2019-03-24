@@ -15,8 +15,8 @@ Service owners can share access with other users who are collaborating in team, 
 * Users with _**Write**_ access in this category will get read-write permissions to the code repository
 
 #### Deploy Access is used to control the deployment access of the service
-* Users with _**Read**_ access in this category will get read access to deployment logs for this service in Jazz UI
-* Users with _**Write**_ access in this category can trigger deployments and access logs for this service in Jazz UI
+* Users with _**Read**_ access in this category will get read access to deployment details for this service in Jazz UI
+* Users with _**Write**_ access in this category can trigger deployments and access deployment details for this service in Jazz UI
 
 ## Manage Access
 From the service catalog page, click on the service which will take you to the service overview page. You can find Access Control tab which will be used to manage access control as shown below. Only users with admin access to the service can manage the access
