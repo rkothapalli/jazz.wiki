@@ -2,8 +2,8 @@
 
 Service owners can share access with other users who are collaborating in team, application or product setup. Access control determines what users can or cannot do in a service based on the role. Users can be added or removed from specific roles in a given category using Access Control feature.
 
-* [Access Categories](https://github.com/rkothapalli/jazz/wiki/Access-Control#Access-Categories)
-* [Manage Access](https://github.com/rkothapalli/jazz/wiki/Access-Control#Manage-Access)
+* [Access Categories](#access-categories)
+* [Manage Access](#manage-access)
 
 ## Access Categories
 #### Management Access is used to manage the service
@@ -22,9 +22,11 @@ Service owners can share access with other users who are collaborating in team, 
 From the service catalog page, click on the service which will take you to the service overview page. You can find Access Control tab which will be used to manage access control as shown below. Only users with admin access to the service can manage the access
 
 
-
+![Jazz UI - Access Control](https://github.com/jazz/misc/wiki/images/JazzUI_AccessControl.JPG)
 
 
 
 Click on the edit button to add users to each of the categories
+
+![Jazz UI - Edit Access Control](https://github.com/tmobile/jazz/misc/wiki/images/JazzUI_EditAccessControl.JPG)
 
