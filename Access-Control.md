@@ -22,7 +22,7 @@ Service owners can share access with other users who are collaborating in team, 
 From the service catalog page, click on the service which will take you to the service overview page. You can find Access Control tab which will be used to manage access control as shown below. Only users with admin access to the service can manage the access
 
 
-![Jazz UI - Access Control](https://github.com/jazz/misc/wiki/images/JazzUI_AccessControl.JPG)
+![Jazz UI - Access Control](https://github.com/tmobile/jazz/misc/wiki/images/JazzUI_AccessControl.JPG)
 
 
 
